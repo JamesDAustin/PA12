@@ -1,1 +1,3 @@
-# PA12
+Looking at the line chart, there is a clear downward trend between engine displacement (disp) and miles per gallon (mpg). As engine size gets bigger, fuel efficiency goes down, which makes sense because larger engines burn more gas to run.
+
+Separating the cars by cylinder count (cyl) makes it easy to see three separate groups along the chart. Four-cylinder cars sit in the top-left corner with the smallest engines (around 71 to 147 cubic inches) and get the best gas mileage, ranging from roughly 21 to 34 mpg. Six-cylinder cars fall right in the middle, with average engine sizes (145 to 258 cubic inches) and moderate fuel efficiency between 17 and 21 mpg. Eight-cylinder cars take up the bottom-right side of the graph, having the largest engines (275 to 472 cubic inches) and the lowest gas mileage, mostly between 10 and 19 mpg. Overall, cars with bigger engines and more cylinders get noticeably worse fuel economy.
